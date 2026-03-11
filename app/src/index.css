@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  /* Background layers (dark → lighter) */
+  --color-bg-primary: #0D0F11;
+  --color-bg-secondary: #161A1E;
+  --color-bg-tertiary: #1E2328;
+  --color-bg-elevated: #262B31;
+
+  /* Text */
+  --color-text-primary: #E8EAED;
+  --color-text-secondary: #9AA0A8;
+  --color-text-muted: #5C6370;
+
+  /* Accent — "Axiom Blue" */
+  --color-accent: #4A9EF5;
+  --color-accent-hover: #6BB3FF;
+  --color-accent-subtle: #4A9EF520;
+
+  /* Semantic */
+  --color-correct: #34D399;
+  --color-correct-bg: #34D39915;
+  --color-incorrect: #F87171;
+  --color-incorrect-bg: #F8717115;
+  --color-warning: #FBBF24;
+
+  /* Star ratings */
+  --color-star-empty: #2A2F35;
+  --color-star-1: #F87171;
+  --color-star-2: #FB923C;
+  --color-star-3: #FBBF24;
+  --color-star-4: #34D399;
+  --color-star-5: #4A9EF5;
+
+  /* Typography scale */
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-bg-primary);
+    color: var(--color-text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+  }
+}

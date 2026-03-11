@@ -1,0 +1,27 @@
+{
+  "name": "pipeline",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "seed-graph": "tsx src/seed-knowledge-graph.ts",
+    "parse-vocab": "tsx src/parse-vocab.ts",
+    "seed-vocab": "tsx src/seed-vocab.ts",
+    "parse-questions": "tsx src/parse-questions-txt.ts",
+    "parse-pdf": "tsx src/parse-questions-pdf.ts",
+    "seed-questions": "tsx src/seed-questions.ts",
+    "generate": "tsx src/generate-questions.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.78.0",
+    "@supabase/supabase-js": "^2.99.0",
+    "dotenv": "^17.3.1",
+    "pdf-parse": "^2.4.5",
+    "postgres": "^3.4.8",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.4.0"
+  }
+}
